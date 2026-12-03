@@ -42,9 +42,8 @@ Legacy Mode does not support:
 
 - Control (touch, mouse, and keyboard)
 - Copy and paste
-- Wireless connections
 
-Legacy capture is a fallback mode with limited support and requires a USB connection. To use it:
+Legacy capture is a fallback mode with limited support. It works over USB, or over Wi-Fi when the iPhone and computer are on the same network. To use it:
 
 1. Make sure the Vysor app is installed on the iPhone or iPad.
 2. Open the app and start its screen broadcast.
