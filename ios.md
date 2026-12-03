@@ -1,5 +1,5 @@
 ---
-description: "Setting up iOS mirroring and control with Apple's developer mode."
+description: "Setting up iOS mirroring and control with Apple's developer mode, including the legacy Vysor app fallback."
 ---
 
 # iOS Setup
@@ -29,6 +29,29 @@ Vysor mirrors and controls iPhone and iPad using Apple's developer mode.
 5. The device screen appears in the Vysor window. Use your mouse and keyboard to control it.
 
 After the first USB connection, the device can be switched to wireless mirroring — see [Wireless Connections](/manual/wireless).
+
+## Legacy iOS Capture
+
+When to use Legacy iOS capture:
+
+- Mirroring a camera app is not possible with regular iOS capture. Legacy mode allows camera app capture.
+- Developer Mode is unavailable.
+- The device is running iOS 26 or earlier.
+
+Legacy Mode does not support:
+
+- Control (touch, mouse, and keyboard)
+- Copy and paste
+- Wireless connections
+
+Legacy capture is a fallback mode with limited support and requires a USB connection. To use it:
+
+1. Make sure the Vysor app is installed on the iPhone or iPad.
+2. Open the app and start its screen broadcast.
+3. In the Vysor desktop app, open the device and go to **Settings → Image Settings**.
+4. Turn on **Legacy iOS capture**, then save. Vysor reloads the device window and connects through the app.
+
+If Vysor cannot connect, confirm the Vysor app is open and its screen broadcast is running.
 
 ## Notes
 

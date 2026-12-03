@@ -39,6 +39,8 @@ Developer Mode appears after the device has been connected and trusted by a comp
 2. Open **Settings → Privacy & Security → Developer Mode**.
 3. Turn it on, restart the device, unlock it, and confirm **Turn On**.
 
+If Developer Mode cannot be enabled, use [Legacy iOS Capture](/ios#legacy-ios-capture) with the Vysor app instead.
+
 ## Developer Image Install Fails
 
 On the first connection, Vysor downloads and installs Apple's developer image. If this fails:
