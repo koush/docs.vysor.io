@@ -6,9 +6,9 @@ description: "Vysor billing: refund policy, and managing or canceling subscripti
 
 ## Refunds
 
-First time purchases are refundable within 24 hours of purchase. Contact [billing@vysor.io](mailto:billing@vysor.io) from your purchasing email account to request a refund. Include the account email used for the purchase, or an order/receipt number.
+All sales are final and non-refundable. The free version is available to thoroughly test the product.
 
-Subscription renewals are non-refundable. Automatic subscription renewal can be disabled at any time, and the subscription will remain active for the remainder of the term.
+Automatic subscription renewal can be disabled at any time, and the subscription will remain active for the remainder of the term.
 
 ## Managing and Canceling Subscriptions
 
