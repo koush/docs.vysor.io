@@ -32,7 +32,19 @@ Desktop notifications, drag-and-drop file transfer, and multiple displays are An
 
 ## Purchasing
 
-Log in to Vysor and click **Upgrade** to purchase Vysor Pro. Licenses are per-account and can be used on all of your devices. <!-- TODO(verify): purchase options (monthly/annual/lifetime) per the approved pricing before publishing. -->
+Log in to Vysor and click **Upgrade to Pro** on the home screen, then click **Upgrade Now** to complete the purchase in the billing portal. Licenses are per-account and can be used on all of your devices. <!-- TODO(verify): purchase options (monthly/annual/lifetime) per the approved pricing before publishing. -->
+
+When the purchase is complete, return to Vysor and click **Retrieve License** to activate Pro.
+
+## Retrieving License
+
+If you did not retrieve your license when you purchased it — or you are setting up Vysor on another computer later — you can retrieve it at any time.
+
+1. Log in to Vysor with the same account you used for the purchase.
+2. Click **Upgrade to Pro** on the home screen.
+3. Click **Retrieve License** and wait while Vysor checks your license sources.
+
+Pro is unlocked as soon as your purchase is found, and the license covers every device where you sign in with that account. Vysor also recovers licenses automatically on login; **Retrieve License** forces a fresh check against the server.
 
 ## Managing Your License
 
