@@ -24,4 +24,4 @@ After an initial USB connection, Vysor can reconnect over the local network. And
 
 ## AI Automation (MCP)
 
-The native desktop app can expose the open device viewer as a local [MCP server](/manual/mcp). AI clients use screenshots and input tool calls to operate the device, and the endpoint stops when the viewer closes.
+The native desktop app runs a local [MCP server](/manual/mcp) that lists and controls the connected devices. AI clients use screenshots and input tool calls to operate a device; the endpoint is a single per-install URL that listens while the app runs.

@@ -26,7 +26,7 @@ options and trial terms to be confirmed before publishing. -->
 | [Vysor Share](/share) |  | ✅ |
 | [AI automation (MCP)](/manual/mcp) |  | ✅ |
 
-Desktop notifications, drag-and-drop file transfer, and multiple displays are Android-only. AI automation (MCP) is available in the native desktop app while a device viewer is open.
+Desktop notifications, drag-and-drop file transfer, and multiple displays are Android-only. AI automation (MCP) is available in the native desktop app.
 
 [Enterprise](/enterprise) adds team licensing and web-based Share access management.
 
